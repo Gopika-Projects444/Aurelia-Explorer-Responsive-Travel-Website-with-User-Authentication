@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="form-box">
+        <form id="signupForm">
+            <h1>Aurelia Explorer</h1>
+            <h2>Sign Up</h2>
+
+            <input type="text" id="name" placeholder="Full Name">
+            <input type="email" id="email" placeholder="Email">
+            <input type="text" id="phone" placeholder="Phone Number">
+            <input type="text" id="city" placeholder="City">
+
+            <div class="password-box">
+                <input type="password" id="password" placeholder="Password">
+                <span onclick="showPass('password')">👁</span>
+            </div>
+
+            <div class="password-box">
+                <input type="password" id="confirmPassword" placeholder="Confirm Password">
+                <span onclick="showPass('confirmPassword')">👁</span>
+            </div>
+
+            <button type="submit">Create Account</button>
+
+            <p>Already have an account? <a href="signin.html">Sign In</a></p>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

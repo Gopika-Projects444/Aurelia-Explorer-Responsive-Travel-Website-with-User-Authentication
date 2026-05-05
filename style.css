@@ -1,0 +1,196 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+#signinForm h1{
+    text-align: center;
+    color: #007bff;
+}
+#signupForm h1{
+    text-align: center;
+    color: #007bff;
+}
+.hero{
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url("hero.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 90vh;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1{
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.hero p{
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+
+.hero .btn-primary{
+    background-color: #f0ab92;
+    border: none;
+    color: black;
+    padding: 10px 20px;
+}
+
+.hero .btn-primary:hover{
+    background-color: #66ebc1;
+}
+
+.feature-box{
+    padding: 20px;
+    text-align: center;
+}
+
+.destination img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.contact{
+    background: #f4f4f4;
+    padding: 50px 0;
+}
+
+footer{
+    background: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.navbar-nav .nav-link{
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover{
+    color: #ffd166;
+    transform: scale(1.05);
+}
+.form-box{
+    max-width: 400px;
+    margin: 50px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.form-box h2{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.form-box input{
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.form-box button{
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+.form-box button:hover{
+    background: #0056b3;
+}
+.error{
+    color: red;
+    font-size: 12px;
+}
+.password-box{
+    position: relative;
+}
+.password-box span{
+    position: absolute;
+    right: 10px;
+    top: 15px;
+    cursor: pointer;
+}
+.travel-highlight h4{
+    font-size: 2rem;
+    color: #007bff;
+    font-weight: bold;
+}
+.travel-highlight p{
+    margin-top: 5px;
+    color: #555;
+}
+.testimonial-card{
+    border: none;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.testimonial-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+.gallery img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.gallery img:hover{
+    transform: scale(1.05);
+}
+.newsletter{
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 50px 0;
+}
+.newsletter input{
+    padding: 10px;
+    border: none;
+}
+.newsletter button{
+    margin-top: 10px;
+}
+@media (max-width: 768px){
+    .gallery img{
+        height: 150px;
+    }
+}
+@media (max-width: 768px){
+    .hero{
+        height: 70vh;
+        padding: 20px;
+    }
+
+    .hero h1{
+        font-size: 2rem;
+    }
+
+    .hero p{
+        font-size: 1rem;
+    }
+
+    .destination img{
+        height: 200px;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px){
+    .hero h1{
+        font-size: 2.5rem;
+    }
+
+    .destination img{
+        height: 220px;
+    }
+}
